@@ -1,0 +1,344 @@
+{
+  "heading": "Assessment",
+  "topics": [
+   
+  {
+    "heading": "Lines And Angles",
+    "questions": [
+      {
+        "questionNo": 1,
+        "question": "What could be the size of this angle?",
+        "image": "assests/images/question/1.png",
+        "options": [
+          { "text": "81°" },
+          { "text": "60°" },
+          { "text": "30°" },
+          { "text": "90°" }
+        ],
+        "answer":0
+      },
+      {
+        "questionNo": 2,
+        "question": "If the markings on a circular clock face are placed 30° apart, how many markings are there?",
+        "options": [
+          { "text": "10" },
+          { "text": "12" },
+          { "text": "15" },
+          { "text": "18" }
+        ],
+        "answer": 1
+      },
+      {
+        "questionNo": 3,
+        "question": "Write the co-interior angle to ∠UQR:<br><img src = './assests/images/question/2.png' width = '25%' ><br>∠ ______",
+        "input": [""],
+        "answer": ["WRQ"]
+      },
+      {
+        "questionNo": 4,
+        "question": "Parallel lines are intersected by transversals. One angle is 124° and another is 72°.<br><img src = './assests/images/question/3.png' width = '25%' ><br> Find the values of the pronumerals.<br>a = ______°<br>b = ______°",
+        "input": ["", ""],
+        "answer": ["56", "108"]
+      },
+      {
+        "questionNo": 5,
+        "question": "In the diagram, a transversal cuts lines PQ and RS. Which statement correctly describes whether PQ and RS are parallel, with a valid reason?",
+        "image": "assests/images/question/4.png",
+        "options": [
+          { "text": "PQ and RS are parallel because the co-interior angles are equal" },
+          { "text": "PQ and RS are parallel because the co-interior angles add up to 180°" },
+          { "text": "PQ and RS are not parallel because the co-interior angles are equal" },
+          { "text": "PQ and RS are not parallel because the co-interior angles do not add up to 180°" }
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "heading": "Polygons And Their Properties",
+    "questions": [
+      {
+        "questionNo": 6,
+        "question": "Find the angle labelled y in the three-sided polygon below.<br><img src = './assests/images/question/5.png' width = '25%' ><br> y = ______",
+        "input": [""],
+        "answer": ["33"]
+      },
+      {
+        "questionNo": 7,
+        "question": "Write the value of the missing angle in the blank space.<br><img src = './assests/images/question/7.png' width = '25%' ><br> y = ______",
+     
+        "input": [""],
+        "answer": ["130"]
+      },
+      {
+        "questionNo": 8,
+        "question": "A landscape designer is creating a regular polygon-shaped flower bed with 12 equal sides. To ensure perfect symmetry, she measures the exterior angle at each corner. What is the measure of each exterior angle?",
+        "options": [
+          { "text": "30°" },
+          { "text": "36°" },
+          { "text": "40°" },
+          { "text": "45°" }
+        ],
+        "answer": 0
+      },
+      {
+        "questionNo": 9,
+        "question": "A craftsman is building a regular polygon frame. Each exterior angle measures 40°. How many sides does the frame have?",
+        "options": [
+          { "text": "7" },
+          { "text": "8" },
+          { "text": "9" },
+          { "text": "10" }
+        ],
+        "answer": 2
+      },
+      {
+        "questionNo": 10,
+        "question": "A student draws a polygon with 9 sides and wants to find how many diagonals can be drawn inside it.",
+        "image": "assests/images/question/9.png",
+        "options": [
+          { "text": "24" },
+          { "text": "27" },
+          { "text": "30" },
+          { "text": "36" }
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "heading": "Quadrilaterals And Their Properties",
+    "questions": [
+      {
+        "questionNo": 11,
+        "question": "Is the given parallelogram a rhombus?",
+        "image": "assests/images/question/10.png",
+        "options": [
+          { "text": "Yes" },
+          { "text": "No" }
+        ],
+        "answer": 1,
+        "explanation": "A diagonal of a parallelogram bisects a pair of opposite angles if and only if the parallelogram is a rhombus. Clearly the given diagonal does not bisect the angles, as one is 49 and other 47. So, it is not a rhombus."
+      },
+      {
+        "questionNo": 12,
+        "question": "Fill the box with the correct measure in the given figure of a rectangle.<br><img src = './assests/images/question/11.png' width = '25%' ><br> a = ______",
+        "input": [""],
+        "answer": ["46"]
+      },
+      {
+        "questionNo": 13,
+        "question": "Find the measure of the indicated angles in the given quadrilateral:<br><img src = './assests/images/question/13.png' width = '25%' ><br>a° = ______°<br>b° = ______°",
+        
+        "input": ["", ""],
+        "answer": ["90", "118"]
+      },
+      {
+        "questionNo": 14,
+        "question": "Determine the missing values by applying the properties of the given quadrilateral.<br><img src = './assests/images/question/14.png' width = '25%' ><br> a = ______° <br> b = ______ cm ",
+        "input": ["", ""],
+        "answer": ["110", "2"]
+      },
+      {
+        "questionNo": 15,
+        "question": "Choose the word that makes the sentence true.<br>A square is ______ a rhombus.",
+        "options": [
+          { "text": "Always" },
+          { "text": "Sometimes" },
+          { "text": "Never" }
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "heading": "Algebra I",
+    "questions": [
+     {
+  "questionNo": 16,
+  "type": "drop-down",
+  "question": "Solve the expressions separately and check if they are equivalent or not.<br><br>Expression A: 6m² + 4m − m + 5<br>= ______ ______<sup>______</sup> + ______ + ______<br><br>Expression B: 6m² + 2m + m + 5<br>= ______ ______<sup>______</sup> + ______ + ______<br><br>Hence, the given two expressions are:<br><drop>______</drop>",
+  "dropdowns": {
+    "10": ["Equivalent", "Not Equivalent"]
+  },
+  "input": ["", "", "", "", "", "", "", "", "", "", ""],
+  "answer": ["6", "m", "2", "3m", "5", "6", "m", "2", "3m", "5", "Equivalent"]
+},
+      {
+        "questionNo": 17,
+        "question": "Evaluate the expression for x = 3, y = 2 and z = 4.<br>Expression: x²y + yz<br>x²y + yz<br>= ______² × ______ + ______ × ______<br>= ______ × ______ + ______<br>= ______ + ______<br>= ______",
+        "input": ["", "", "", "", "", "", "", "", "", ""],
+        "answer": ["3", "2", "2", "4", "9", "2", "8", "18", "8", "26"]
+      },
+      {
+        "questionNo": 18,
+        "question": "Two students evaluated the expression below using the given values.<br>Expression: b² + 3ac<br>Given: a = −2, b = −4, c = −1<br>Arjun says: The value of the expression is 10.<br>Meera says: The value of the expression is 22.<br>Who is correct?",
+        "options": [
+          { "text": "Only Arjun" },
+          { "text": "Only Meera" },
+          { "text": "Neither Arjun nor Meera" }
+        ],
+        "answer": 1
+      },
+     {
+  "questionNo": 19,
+  "question": "Simplify the following product.<br>5x × 2y × x<br>= ______ ______<sup>______</sup> ______",
+  "input": ["", "", "", ""],
+  "answer": ["10", "x", "2", "y"]
+},
+      {
+  "questionNo": 20,
+  "question": [
+    "Convert the algebraic fraction below into an equivalent algebraic fraction with denominator 15n.<br>",
+    { "fraction": { "numerator": "4z", "denominator": "3" } },
+    " = ",
+    { "fraction": { "numerator": "______", "denominator": "______" } }
+  ],
+  "input": ["", ""],
+  "answer": ["20nz", "15n"]
+}
+    ]
+  },
+  {
+    "heading": "Algebra II",
+    "questions": [
+     {
+  "questionNo": 21,
+  "question": [
+    "Find the difference.<br>",
+    { "fraction": { "numerator": "7a", "denominator": "10" } },
+    " − ",
+    { "fraction": { "numerator": "3a", "denominator": "8" } },
+    " = ",
+    { "fraction": { "numerator": "______", "denominator": "______" } }
+  ],
+  "input": ["", ""],
+  "answer": ["13a", "40"]
+},
+      {
+  "questionNo": 22,
+  "question": [
+    "Write the following expression as a single algebraic fraction. (Do not simplify your answer)<br>",
+    { "fraction": { "numerator": "p", "denominator": "2" } },
+    " + ",
+    { "fraction": { "numerator": "p", "denominator": "6" } },
+    " + ",
+    { "fraction": { "numerator": "p", "denominator": "3" } },
+    " LCD = ______<br>= ",
+    { "fraction": { "numerator": "______", "denominator": "______" } },
+    " + ",
+    { "fraction": { "numerator": "______", "denominator": "______" } },
+    " + ",
+    { "fraction": { "numerator": "______", "denominator": "______" } },
+    "<br>= ",
+    { "fraction": { "numerator": "______", "denominator": "______" } }
+  ],
+  "input": ["", "", "", "", "", "", "", "", ""],
+  "answer": ["6", "3p", "6", "p", "6", "2p", "6", "6p", "6"]
+},
+      {
+  "questionNo": 23,
+  "question": [
+    "Simplify the following algebraic fraction by cancelling out the common factors.<br>",
+    { "fraction": { "numerator": "15ab", "denominator": "20ac" } },
+    " = ",
+    { "fraction": { "numerator": "______", "denominator": "______" } }
+  ],
+  "input": ["", ""],
+  "answer": ["3b", "4c"]
+},
+{
+  "questionNo": 24,
+  "question": [
+    "Divide the following algebraic terms and simplify your answer.<br>24bcde ÷ 18bce = ",
+    { "fraction": { "numerator": "______", "denominator": "______" } },
+    " = ",
+    { "fraction": { "numerator": "______", "denominator": "______" } }
+  ],
+  "input": ["", "", "", ""],
+  "answer": ["24bcde", "18bce", "4d", "3"]
+},
+      {
+  "questionNo": 25,
+  "question": [
+    "Work through the expression carefully, simplifying by multiplication, collecting like terms, and reducing the final fraction.<br>",
+    { "fraction": { "numerator": "8xyz + 4zyx + 2x × yz", "denominator": "5z × 4xy" } },
+    "<br>= ",
+    { "fraction": { "numerator": ["______", "+", "______"], "denominator": "______" } },
+    "<br>= ",
+    { "fraction": { "numerator": "______", "denominator": "______" } },
+    " = ",
+    { "fraction": { "numerator": "______", "denominator": "______" } }
+  ],
+  "input": ["", "", "", "", "", "", ""],
+  "answer": ["12xyz", "2xyz", "20xyz", "14xyz", "20xyz", "7", "10"]
+}
+    ]
+  },
+  {
+    "heading": "Algebra III & Exponents",
+    "questions": [
+     {
+  "questionNo": 26,
+  "question": [
+    "Multiply the following algebraic fractions. Keep your answer unsimplified.<br>",
+    { "fraction": { "numerator": "4p", "denominator": "11" } },
+    " × ",
+    { "fraction": { "numerator": "3pq", "denominator": "5" } },
+    "<br>= ",
+    { "fraction": { "numerator": ["______", "______", { "sup": "______" }, "______"], "denominator": "______" } }
+  ],
+  "input": ["", "", "", "", ""],
+  "answer": ["12", "p", "2", "q", "55"]
+},
+{
+  "questionNo": 27,
+  "question": [
+    "Find the quotient of the following and write your answer in lowest terms.<br>",
+    { "fraction": { "numerator": "18xy", "denominator": "12" } },
+    " ÷ 3 = ",
+    { "fraction": { "numerator": "______", "denominator": "______" } }
+  ],
+  "input": ["", ""],
+  "answer": ["xy", "2"]
+},
+      {
+        "questionNo": 28,
+        "question": "Select all the expressions that are equivalent to 5³ × 2³.",
+        "image": "assests/images/question/36.png",
+        "options": [
+          { "text": "1 only" },
+          { "text": "1 & 2 only" },
+          { "text": "2 & 3 only" },
+          { "text": "1, 2 & 4 only" }
+        ],
+        "answer": 3
+      },
+      {
+  "questionNo": 29,
+  "type": "drop-down",
+  "question": "Write −0.00456 in scientific notation.<br><br>Move the decimal to make a number with absolute value between 1 and 10<br>−0.00456 ⟶ ______<br>The decimal moved ______ places to the <drop>______</drop><br>The power of 10 is ______<br>The scientific notation of −0.00456 is<br>______ × 10<sup>______</sup>",
+  "dropdowns": {
+    "2": ["right", "left"]
+  },
+  "input": ["", "", "", "", "", ""],
+  "answer": ["-4.56", "3", "right", "-3", "-4.56", "-3"]
+},
+{
+  "questionNo": 30,
+  "type": "drop-down",
+  "question": "Write −3.8 × 10³ in standard form.<br>The exponent is positive 3 so the decimal moves ______ places to the <drop>______</drop><br>−3.8 ⟶ ______<br>The standard form of −3.8 × 10³ is ______",
+  "dropdowns": {
+    "1": ["right", "left"]
+  },
+  "input": ["", "", "", ""],
+  "answer": ["3", "right", "-3800", "-3800"]
+}
+    ]
+  
+
+
+
+    }
+  ]
+}
